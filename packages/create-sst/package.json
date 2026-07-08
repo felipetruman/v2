@@ -32,7 +32,7 @@
     "node-fetch": "3.2.10",
     "ora": "^6.1.0",
     "patch-package": "^6.5.1",
-    "undici": "^5.9.1"
+    "undici": "^6.27.0"
   },
   "gitHead": "8ac2d0abc11d5de721c87658bb445e3d6c211dcf",
   "devDependencies": {
